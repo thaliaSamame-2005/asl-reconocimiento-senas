@@ -1,0 +1,10 @@
+# Detector con la CNN (detector_cnn.py) y notebooks de entrenamiento
+tensorflow
+opencv-python
+numpy
+scikit-learn
+matplotlib
+pandas
+scikit-image
+scipy
+mediapipe==0.10.14

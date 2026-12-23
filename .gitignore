@@ -1,0 +1,19 @@
+# Ambientes virtuales
+venv*/
+.venv/
+
+# Dataset e imagenes (se descargan aparte, ver README)
+alphabet/
+dataset/
+data/
+
+# Datos que genera la app
+historial.json
+
+# Modelo que no se sube por tamano (se regenera con paso2_modelos.ipynb)
+modelos/random_forest.pkl
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

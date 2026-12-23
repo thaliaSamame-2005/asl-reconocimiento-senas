@@ -1,0 +1,6 @@
+# App de escritorio (main.py) y detector con MediaPipe + SVM (detector_asl.py)
+PyQt5
+opencv-python
+mediapipe==0.10.14
+scikit-learn
+numpy
